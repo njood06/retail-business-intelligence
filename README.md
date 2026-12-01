@@ -118,3 +118,17 @@ Business Intelligence, Data Cleaning, Data Transformation, Data Modeling, DAX, K
 ## Project Type
 
 Independent Data Science and Business Intelligence Portfolio Project.
+
+## Dashboard Previews
+
+### 1. Executive Overview
+
+![Executive Overview](executive-overview.png)
+
+### 2. Product & Store Performance
+
+![Product and Store Performance](product-store-performance.png)
+
+### 3. Customer Analytics & RFM
+
+![Customer Analytics and RFM](customer-analytics-rfm.png)
